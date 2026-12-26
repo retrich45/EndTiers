@@ -1,4 +1,60 @@
 {
-  "updatedAt": null,
-  "players": []
+  "updatedAt": "2026-12-26T18:06:41.551635+00:00",
+  "players": [
+    {
+      "name": "Lemohimove",
+      "region": "EU",
+      "tiers": {
+        "Standart": "LT3",
+        "DiaStandart": null,
+        "StPro": null,
+        "StPlus": null,
+        "Buri": null
+      }
+    },
+    {
+      "name": "rahmanjanchik_1",
+      "region": "EU",
+      "tiers": {
+        "Standart": "HT5",
+        "DiaStandart": null,
+        "StPro": null,
+        "StPlus": null,
+        "Buri": null
+      }
+    },
+    {
+      "name": "retrich__",
+      "region": "EU",
+      "tiers": {
+        "Standart": "LT2",
+        "DiaStandart": null,
+        "StPro": null,
+        "StPlus": null,
+        "Buri": "LT2"
+      }
+    },
+    {
+      "name": "unmerciful",
+      "region": "EU",
+      "tiers": {
+        "Standart": "HT3",
+        "DiaStandart": null,
+        "StPro": null,
+        "StPlus": null,
+        "Buri": null
+      }
+    },
+    {
+      "name": "ya_razve_skechyn",
+      "region": "EU",
+      "tiers": {
+        "Standart": "HT2",
+        "DiaStandart": null,
+        "StPro": null,
+        "StPlus": null,
+        "Buri": null
+      }
+    }
+  ]
 }
